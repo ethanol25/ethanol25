@@ -20,7 +20,7 @@ I *know* Python, SQL, C, C#, PHP, jQuery and Java
 ![dale-cooper](https://github.com/user-attachments/assets/23627b0b-6eac-455e-acfc-1dbb3ea6f967)
 <br>
 
-Contact me at [ethandye04@gmail.com](mailto:ethandye04@gmail.com) || [LinkedIn](https://www.linkedin.com/in/ethandye-/)
+Feel free to contact me at [ethandye04@gmail.com](mailto:ethandye04@gmail.com) || [LinkedIn](https://www.linkedin.com/in/ethandye-/)
 </div>
 
 
