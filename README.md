@@ -4,14 +4,7 @@
 
 ### Full Stack Engineer
 
-I am a **Computer Science** student at the University of Nebraska-Lincoln  
-Minoring in **Mathematics**
-
-### Languages/Frameworks
-  
-I am *proficient* in Javascript, React, and C++  
-I *know* Python, SQL, C, C#, PHP, jQuery and Java  
-
+**Computer Science** student at the University of Nebraska-Lincoln  
 
 | GitHub Stats | Top Languages |
 | :---: | :---: |
