@@ -1,10 +1,19 @@
 <div align="center">
   
 ## Hi there, I am ethanol25 👋
+Computer Science student at the University of Nebraska-Lincoln, interning at Telex Radio Dispatch, working on emergency service software.
 
-### Full Stack Engineer
+Started coding in lockdown like everybody else. Into React, emulation, self hosting, and movies.
 
-**Computer Science** student at the University of Nebraska-Lincoln  
+Projects:
+
+Repeat Resume: WIP
+
+Personal Site: WIP
+
+
+
+
 
 | GitHub Stats | Top Languages |
 | :---: | :---: |
